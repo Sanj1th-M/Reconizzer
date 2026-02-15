@@ -4,7 +4,7 @@ A production-grade Firefox browser extension for web technology reconnaissance a
 
 ## Features
 
-- 🔍 **Technology Detection**: Identifies 35+ web technologies using Wappalyzer-schema regex patterns.
+- 🔍 **Technology Detection**: Identifies 35+ web technologies using Reconizzer-schema regex patterns.
 - ⚡ **Multi-Layered Analysis**: Scans HTTP headers, HTML source, `<meta>` tags, and main-world JS globals.
 - 🔗 **Implies Resolution**: Automatically detects implied technologies (e.g., WordPress → PHP + MySQL).
 - 🛡️ **Security Header Analysis**: Analyzes response headers for missing or misconfigured protections.
