@@ -1,0 +1,69 @@
+{
+    "manifest_version": 3,
+    "name": "Reconizzer Pro",
+    "version": "2.0.0",
+    "description": "Professional-grade web technology profiler with Hybrid Confidence Engine",
+    "permissions": [
+        "activeTab",
+        "storage",
+        "webRequest",
+        "scripting",
+        "tabs"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "scripts": [
+            "background.js"
+        ]
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": "icon/icon.svg"
+    },
+    "icons": {
+        "16": "icon/icon.svg",
+        "32": "icon/icon.svg",
+        "48": "icon/icon.svg",
+        "128": "icon/icon.svg"
+    },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "inject.js",
+                "icon/icon.svg",
+                "assets/vuln-db.json"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "reconizzer@extension",
+            "strict_min_version": "142.0",
+            "data_collection_permissions": {
+                "required": [
+                    "none"
+                ],
+                "optional": []
+            }
+        }
+    }
+}
