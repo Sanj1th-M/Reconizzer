@@ -2,6 +2,10 @@
 
 A production-grade Firefox browser extension for web technology reconnaissance and security analysis. Identifies CMS, frameworks, servers, and libraries using a multi-layered detection engine.
 
+## Add this Extention on Firefox/Firefox-Android
+
+https://addons.mozilla.org/addon/reconizzer-pro/
+
 ## Features
 
 - 🔍 **Technology Detection**: Identifies 35+ web technologies using Reconizzer-schema regex patterns.
